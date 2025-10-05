@@ -1,5 +1,6 @@
+import pandas as pd
 def main():
-    print("Hello from desafio-latam!")
+    ingest = pd.read_csv('data/country_data.csv')
 
 
 if __name__ == "__main__":
